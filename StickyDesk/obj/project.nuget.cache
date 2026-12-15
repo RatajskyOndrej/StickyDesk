@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "2jCdxKI2VbI=",
+  "success": true,
+  "projectFilePath": "D:\\Users\\ondrej.ratajsky\\RiderProjects\\StickyDesk\\StickyDesk.csproj",
+  "expectedPackageFiles": [
+    "D:\\Users\\ondrej.ratajsky\\.nuget\\packages\\h.generatedicons.system.drawing\\2.4.1\\h.generatedicons.system.drawing.2.4.1.nupkg.sha512",
+    "D:\\Users\\ondrej.ratajsky\\.nuget\\packages\\h.notifyicon\\2.4.1\\h.notifyicon.2.4.1.nupkg.sha512",
+    "D:\\Users\\ondrej.ratajsky\\.nuget\\packages\\h.notifyicon.wpf\\2.4.1\\h.notifyicon.wpf.2.4.1.nupkg.sha512",
+    "D:\\Users\\ondrej.ratajsky\\.nuget\\packages\\wpf-ui\\4.3.0\\wpf-ui.4.3.0.nupkg.sha512",
+    "D:\\Users\\ondrej.ratajsky\\.nuget\\packages\\wpf-ui.abstractions\\4.3.0\\wpf-ui.abstractions.4.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}
